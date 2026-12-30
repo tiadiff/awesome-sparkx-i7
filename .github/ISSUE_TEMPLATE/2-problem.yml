@@ -1,0 +1,12 @@
+name: Something is wrong
+description: A link that no longer works, or a description that is not right
+title: "Fix: "
+labels: [fix]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Copy the link or the sentence, and say what it should be.
+    validations:
+      required: true
